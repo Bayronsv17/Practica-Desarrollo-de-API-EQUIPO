@@ -1,0 +1,18 @@
+{
+  "name": "tech-stack-hub",
+  "version": "1.0.0",
+  "description": "API service for managing development languages",
+  "main": "src/app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}
