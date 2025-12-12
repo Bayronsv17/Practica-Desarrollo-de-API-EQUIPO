@@ -1,6 +1,6 @@
 import express from "express";
 import userRoutes from "./routes/users.routes.js";
-import languageRoutes from "./routes/lang.routes.js";
+import autosRoutes from "./routes/autos.routes.js";
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -14,7 +14,7 @@ app.get("/", (req, res) => {
 
 // API Routes
 app.use("/api/users", userRoutes);
-app.use("/api/languages", languageRoutes);
+app.use("/api/autos", autosRoutes);
 
 app.listen(PORT, () => {
     console.log(`Server is running on http://localhost:${PORT}`);
